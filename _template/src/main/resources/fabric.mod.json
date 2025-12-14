@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "!!MOD_DESCRIPTION!!",
+  "authors": [
+    "!!AUTHOR!!"
+  ],
+  "license": "!!LICENSE!!",
+  "icon": "assets/!!MOD_ID!!/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "!!JAVA_ROOT_PROJECT_PACKAGE!!.!!MAIN_ENTRYPOINT_CLASS_NAME!!"
+    ]
+  },
+  "mixins": [
+    "!!MOD_ID!!.mixins.json"
+  ],
+  "accessWidener": "!!MOD_ID!!.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.15",
+    "minecraft": "${minecraft}",
+	"fabric-api": "*"
+  }
+}

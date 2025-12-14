@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "!!JAVA_ROOT_PROJECT_PACKAGE!!.mixin",
+  "compatibilityLevel": "${java}",
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
