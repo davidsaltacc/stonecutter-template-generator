@@ -114,7 +114,7 @@ for version in supported_versions:
                 compatible_versions = group
                 break
         
-        f.write("mod.mod.mc_targets=" + " ".join(compatible_versions) + "\n")
+        f.write("mod.mod.mc_targets=" + (" ".join(compatible_versions) if len(compatible_versions) > 1 else compatible_versions[0]) + "\n")
     
         if len(compatible_versions) > 1:
             f.write("mod.mc_dep=>=" + compatible_versions[-1] + " <=" + compatible_versions[0] + "\n")
